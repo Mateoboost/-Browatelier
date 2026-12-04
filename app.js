@@ -82,7 +82,7 @@ const Booking = (() => {
       <div class="bk-bg" data-bk-close></div>
       <div class="bk-dialog" role="dialog" aria-modal="true" aria-labelledby="bk-title">
         <aside class="bk-side">
-          <img class="bk-logo" src="https://browateliercr.com/images/logo-brow-atelier-negro.png" alt="Brow Atelier">
+          <img class="bk-logo" src="/images/logo-brow-atelier-negro.png" alt="Brow Atelier">
           <p class="bk-eyebrow">Reserva en línea</p>
           <div class="bk-summary"></div>
           ${BOOKING.demo ? '<span class="bk-demo">Modo demo</span>' : ""}
