@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cita confirmada | Brow Atelier</title>
+<meta name="description" content="Su cita en Brow Atelier quedó agendada.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F7F4EF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* ---------- Página de gracias ---------- */
+  [hidden]{display:none!important}
+  .ty-hero{display:grid;min-height:calc(100vh - 4rem)}
+  .ty-copy{padding:4rem 1.25rem 4.5rem;display:flex;flex-direction:column;justify-content:center}
+  .ty-check{width:4rem;height:4rem;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;margin-bottom:2rem}
+  .ty-check svg{width:1.6rem;height:1.6rem}
+  .ty-check path{stroke-dasharray:24;stroke-dashoffset:24;animation:ty-draw .7s .35s var(--ease) forwards}
+  @keyframes ty-draw{to{stroke-dashoffset:0}}
+  @media(prefers-reduced-motion:reduce){.ty-check path{animation:none;stroke-dashoffset:0}}
+  .ty-copy h1{margin-top:1rem}
+  .ty-copy .lead{margin-top:1.5rem;max-width:30rem}
+
+  .ty-card{margin-top:2.5rem;border:1px solid var(--border);border-top:2px solid var(--ink);background:rgba(255,255,255,.45);padding:1.5rem;max-width:30rem}
+  .ty-card[hidden]{display:none}
+  .ty-card dl{display:grid;gap:1rem}
+  .ty-card .row{display:flex;gap:.9rem;align-items:flex-start}
+  .ty-card svg{width:1.05rem;height:1.05rem;margin-top:.15rem;flex-shrink:0;color:var(--ink-soft)}
+  .ty-card dt{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:400}
+  .ty-card dd{font-family:var(--serif);font-size:1.35rem;line-height:1.2;margin-top:.15rem}
+
+  .ty-ctas{display:flex;flex-wrap:wrap;gap:1rem 1.75rem;align-items:center;margin-top:2.5rem}
+
+  .ty-photo{position:relative;min-height:22rem}
+  .ty-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+  header .link-arrow{white-space:nowrap}
+  @media(max-width:480px){.ty-back-long{display:none}}
+
+  .ty-next{padding:5rem 0;background:var(--linen)}
+  .ty-next .h2{margin-top:1rem;max-width:36rem}
+  .ty-next .steps li{background:rgba(247,244,239,.55)}
+
+  .ty-visit{padding:5rem 0}
+  .ty-visit-grid{display:grid;gap:3rem}
+  .ty-visit .h2{margin-top:1rem}
+  .ty-visit .contact-info{margin-top:2rem}
+  .ty-visit .map{aspect-ratio:4/3;background:var(--linen)}
+  .ty-visit .map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(1) contrast(.95)}
+
+  @media(min-width:900px){
+    .ty-hero{grid-template-columns:1.05fr .95fr}
+    .ty-copy{padding:5rem 4rem 5rem max(2.5rem,calc((100vw - 80rem)/2 + 2.5rem))}
+    .ty-photo{min-height:auto}
+    .ty-visit-grid{grid-template-columns:1fr 1fr;align-items:center;gap:4rem}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.42 9.42 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.04.67C5.77.67.67 5.77.67 12.04c0 2 .52 3.96 1.52 5.69L.57 23.33l5.73-1.5a11.33 11.33 0 0 0 5.73 1.46h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.89-3.33-8.04z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="1"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="logo"><img src="/images/logo-brow-atelier-negro.png" alt="Brow Atelier"></a>
+    <div class="header-right">
+      <a class="link-arrow" href="/">Volver<span class="ty-back-long"> al sitio</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- CONFIRMACIÓN -->
+  <section class="ty-hero">
+    <div class="ty-copy">
+      <div class="ty-check reveal" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      </div>
+      <p class="eyebrow reveal" style="--i:1" data-copy="eyebrow">Cita confirmada</p>
+      <h1 class="display reveal" style="--i:2"><span data-name-greeting>Gracias.</span><br><em data-copy="title">Le esperamos.</em></h1>
+      <p class="lead reveal" style="--i:3" data-copy="lead">Su cita en Brow Atelier quedó agendada. En breve le llega la confirmación con todos los detalles, y le enviaremos un recordatorio antes de su visita.</p>
+
+      <div class="ty-card reveal" style="--i:4" id="ty-card" hidden>
+        <dl>
+          <div class="row" data-field="servicio" hidden><svg><use href="#i-user"/></svg><div><dt data-copy="servicio-label">Servicio</dt><dd></dd></div></div>
+          <div class="row" data-field="fecha" hidden><svg><use href="#i-cal"/></svg><div><dt>Fecha</dt><dd></dd></div></div>
+          <div class="row" data-field="hora" hidden><svg><use href="#i-clock"/></svg><div><dt>Hora</dt><dd></dd></div></div>
+          <div class="row" data-field="lugar"><svg><use href="#i-pin"/></svg><div><dt>Lugar</dt><dd data-copy="lugar">Avalon Plaza, Local B05, Santa Ana</dd></div></div>
+        </dl>
+      </div>
+
+      <div class="ty-ctas reveal" style="--i:5">
+        <a class="btn btn-dark" data-wa-confirm href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-copy="wa-btn">Escribirnos por WhatsApp</span></a>
+        <a class="link-arrow" href="https://www.instagram.com/browatelier.cr/" target="_blank" rel="noopener">Ver resultados en Instagram<svg><use href="#i-arrow-up"/></svg></a>
+      </div>
+    </div>
+    <figure class="ty-photo img-zoom">
+      <img src="/images/nicole-y-luis-1600.webp" alt="Nicole Torres y Luis Duarte en Brow Atelier">
+    </figure>
+  </section>
+
+  <!-- QUÉ SIGUE -->
+  <section class="ty-next">
+    <div class="wrap">
+      <p class="eyebrow reveal">Qué sigue</p>
+      <h2 class="h2 reveal" style="--i:1" data-copy="next-title">Todo listo para <em>su visita.</em></h2>
+      <ol class="steps" data-steps="servicio">
+        <li class="reveal" style="--i:1"><span class="n">01</span><h3>Revise su confirmación</h3><p>Le enviamos los detalles de la cita. Guárdela para tener a mano la fecha, la hora y la ubicación.</p></li>
+        <li class="reveal" style="--i:2"><span class="n">02</span><h3>Llegue unos minutos antes</h3><p>Así podemos recibirle con calma y empezar a tiempo. Atendemos únicamente con cita previa.</p></li>
+        <li class="reveal" style="--i:3"><span class="n">03</span><h3>¿Necesita cambiar la cita?</h3><p>Escríbanos por WhatsApp con anticipación y con gusto le ayudamos a buscar otro espacio.</p></li>
+      </ol>
+      <ol class="steps" data-steps="academy" hidden>
+        <li class="reveal" style="--i:1"><span class="n">01</span><h3>Revise su confirmación</h3><p>Le enviamos los detalles de la llamada. Guárdela para tener a mano la fecha y la hora.</p></li>
+        <li class="reveal" style="--i:2"><span class="n">02</span><h3>Prepare sus preguntas</h3><p>En la llamada conversamos sobre el Método Naturale Brows, la inversión y las próximas fechas del curso.</p></li>
+        <li class="reveal" style="--i:3"><span class="n">03</span><h3>¿Necesita cambiar la llamada?</h3><p>Escríbanos por WhatsApp con anticipación y con gusto le ayudamos a buscar otro espacio.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CÓMO LLEGAR -->
+  <section class="ty-visit" data-visit>
+    <div class="wrap ty-visit-grid">
+      <div>
+        <p class="eyebrow reveal">Cómo llegar</p>
+        <h2 class="h2 reveal" style="--i:1">Le esperamos en <em>Avalon Plaza.</em></h2>
+        <div class="contact-info reveal" style="--i:2">
+          <div>
+            <h3><svg><use href="#i-pin"/></svg>Ubicación</h3>
+            <address>Avalon Plaza, Local B05<br>Santa Ana, San José, Costa Rica<br>200 metros este de la Cruz Roja de Santa Ana</address>
+            <a class="link-arrow" href="https://share.google/WRPh7Qd7FnYtGc7uS" target="_blank" rel="noopener">Abrir en Google Maps<svg><use href="#i-arrow-up"/></svg></a>
+          </div>
+          <div>
+            <h3><svg><use href="#i-clock"/></svg>Horario</h3>
+            <p>Martes a sábado<br><span class="text-soft">Únicamente con cita previa</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="map reveal" style="--i:2">
+        <iframe title="Ubicación de Brow Atelier en Avalon Plaza, Santa Ana" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Avalon%20Plaza%2C%20Santa%20Ana%2C%20Costa%20Rica&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <img src="/images/logo-brow-atelier-blanco.png" alt="Brow Atelier">
+        <p>Nicole Torres Brow Atelier &amp; Academy. Avalon Plaza, Local B05, Santa Ana, Costa Rica.</p>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/browatelier.cr/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a data-wa-confirm href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Brow Atelier. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   Página de gracias · Brow Atelier
+   Lee datos opcionales de la URL para personalizar la página.
+   Parámetros aceptados (todos opcionales):
+     nombre   → nombre de la persona          ej. ?nombre=Ana
+     servicio → servicio agendado             ej. &servicio=Naturale Brows
+     fecha    → fecha de la cita              ej. &fecha=Sábado 12 de diciembre
+     hora     → hora de la cita               ej. &hora=10:00 a. m.
+     tipo     → "academy" para la llamada de la Academy
+   En GoHighLevel, use la URL de redirección del calendario con
+   los campos personalizados, por ejemplo:
+   https://SU-DOMINIO/gracias-servicios?nombre={{contact.first_name}}&fecha={{appointment.start_date}}&hora={{appointment.start_time}}
+   ========================================================= */
+(function () {
+  const WA_NUMBER = "50660571805";
+  const p = new URLSearchParams(location.search);
+  const clean = v => (v || "").replace(/[<>]/g, "").trim().slice(0, 80);
+  // Si GHL no reemplaza una variable, llega como {{...}}: se ignora.
+  const get = k => { const v = clean(p.get(k)); return /\{\{.*\}\}/.test(v) ? "" : v; };
+
+  const nombre = get("nombre").split(" ")[0];
+  const servicio = get("servicio");
+  const fecha = get("fecha");
+  const hora = get("hora");
+  const academy = get("tipo").toLowerCase() === "academy";
+
+  const set = (key, text) => document.querySelectorAll('[data-copy="' + key + '"]').forEach(el => { el.innerHTML = text; });
+
+  // Saludo con nombre
+  if (nombre) document.querySelector("[data-name-greeting]").textContent = "Gracias, " + nombre + ".";
+
+  // Variante Academy
+  if (academy) {
+    document.title = "Llamada confirmada | Brow Atelier Academy";
+    set("eyebrow", "Llamada confirmada");
+    set("title", "Hablamos pronto.");
+    set("lead", "Su llamada informativa sobre el Método Naturale Brows quedó agendada. En breve le llega la confirmación con todos los detalles.");
+    set("servicio-label", "Llamada");
+    set("next-title", "Todo listo para <em>su llamada.</em>");
+    document.querySelector('[data-steps="servicio"]').hidden = true;
+    document.querySelector('[data-steps="academy"]').hidden = false;
+    document.querySelector('[data-field="lugar"]').hidden = true;
+    document.querySelector("[data-visit]").hidden = true;
+  }
+
+  // Tarjeta con detalles de la cita
+  const card = document.getElementById("ty-card");
+  const fill = (field, value) => {
+    if (!value) return false;
+    const row = card.querySelector('[data-field="' + field + '"]');
+    row.querySelector("dd").textContent = value;
+    row.hidden = false;
+    return true;
+  };
+  const any = [fill("servicio", servicio || (academy ? "Método Naturale Brows" : "")), fill("fecha", fecha), fill("hora", hora)].some(Boolean);
+  if (any) card.hidden = false;
+
+  // WhatsApp con mensaje prellenado
+  let msg = "Hola, " + (academy ? "acabo de agendar una llamada informativa de la Academy" : "acabo de agendar una cita en Brow Atelier");
+  if (fecha) msg += " para el " + fecha + (hora ? " a las " + hora : "");
+  msg += (nombre ? ". Mi nombre es " + nombre + "." : ".") + " Tengo una consulta.";
+  const wa = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+  document.querySelectorAll("[data-wa-confirm]").forEach(a => { a.href = wa; });
+
+  // Animaciones de entrada
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-visible"); io.unobserve(e.target); } });
+  }, { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
