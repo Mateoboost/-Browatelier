@@ -17,6 +17,19 @@ document.querySelectorAll("[data-wa]").forEach(a => {
   a.target = "_blank"; a.rel = "noopener";
 });
 
+/* ---------- Agendar servicios por WhatsApp ----------
+   Los servicios se agendan por WhatsApp. La agenda en línea
+   solo queda para la llamada de la Academy. */
+const WA_BOOK_URL = "https://api.whatsapp.com/send/?phone=50660571805&text=Hola%2C+me+gustar%C3%ADa+agendar+una+cita+en+Brow+Atelier.&type=phone_number&app_absent=0";
+document.querySelectorAll("a[data-wa-book]").forEach(a => {
+  a.href = WA_BOOK_URL; a.target = "_blank"; a.rel = "noopener";
+});
+document.querySelectorAll("li[data-wa-book]").forEach(li => {
+  const go = () => window.open(WA_BOOK_URL, "_blank", "noopener");
+  li.addEventListener("click", go);
+  li.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+});
+
 /* ---------- Agenda (simulada) ----------
    Cada servicio usa el calendario de su especialista.
    Cambia horarios, días y servicios aquí. */

@@ -513,8 +513,8 @@ header.scrolled{box-shadow:0 8px 24px -16px rgba(28,26,24,.35);background:rgba(2
 @media(max-width:767px){.bk{padding:0;align-items:flex-end}.bk-dialog{max-height:calc(100dvh - 1.5rem)}}
 
 /* precios clicables */
-.price-col li[data-book]{cursor:pointer;position:relative}
-.price-col li[data-book]:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.price-col li:is([data-book],[data-wa-book]){cursor:pointer;position:relative}
+.price-col li:is([data-book],[data-wa-book]):focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .price-col li .go{display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;margin-top:.35rem;opacity:.0;transform:translateX(-4px);transition:opacity .2s,transform .2s}
 .price-col li:hover .go,.price-col li:focus-visible .go{opacity:.7;transform:none}
 @media(hover:none){.price-col li .go{opacity:.55;transform:none}}
