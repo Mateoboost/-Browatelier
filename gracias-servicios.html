@@ -16,11 +16,6 @@
   [hidden]{display:none!important}
   .ty-hero{display:grid;min-height:calc(100vh - 4rem)}
   .ty-copy{padding:4rem 1.25rem 4.5rem;display:flex;flex-direction:column;justify-content:center}
-  .ty-check{width:4rem;height:4rem;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;margin-bottom:2rem}
-  .ty-check svg{width:1.6rem;height:1.6rem}
-  .ty-check path{stroke-dasharray:24;stroke-dashoffset:24;animation:ty-draw .7s .35s var(--ease) forwards}
-  @keyframes ty-draw{to{stroke-dashoffset:0}}
-  @media(prefers-reduced-motion:reduce){.ty-check path{animation:none;stroke-dashoffset:0}}
   .ty-copy h1{margin-top:1rem}
   .ty-copy .lead{margin-top:1.5rem;max-width:30rem}
 
@@ -85,10 +80,7 @@
   <!-- CONFIRMACIÓN -->
   <section class="ty-hero">
     <div class="ty-copy">
-      <div class="ty-check reveal" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-      </div>
-      <p class="eyebrow reveal" style="--i:1" data-copy="eyebrow">Cita confirmada</p>
+      <p class="eyebrow reveal" data-copy="eyebrow">Cita confirmada</p>
       <h1 class="display reveal" style="--i:2"><span data-name-greeting>Gracias.</span><br><em data-copy="title">Le esperamos.</em></h1>
       <p class="lead reveal" style="--i:3" data-copy="lead">Su cita en Brow Atelier quedó agendada. En breve le llega la confirmación con todos los detalles, y le enviaremos un recordatorio antes de su visita.</p>
 
