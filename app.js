@@ -29,10 +29,12 @@ const BOOKING = {
     academy: { label: "Llamadas Academy", days: [2,4,6],     start: "16:00", end: "19:00", step: 30, breaks: [], busy: .35 }
   },
   services: {
-    nb:      { name: "Naturale Brows", group: "Naturale Brows", desc: "Nanoblading pelo a pelo", price: "₡155.000", duration: 60, durationLabel: "60 min aprox.", specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
-    retoque: { name: "Retoque Naturale Brows", group: "Naturale Brows", desc: "Para clientas de Naturale Brows", price: "₡55.000", duration: 60, specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
-    refresh: { name: "Refrescamiento Naturale Brows", group: "Naturale Brows", desc: "Retoque antes de 2 años", price: "₡100.000", duration: 60, specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
+    nb:      { name: "Naturale Brows", group: "Naturale Brows", desc: "Primera sesión · nanoblading pelo a pelo", price: "₡175.000", duration: 60, durationLabel: "60 min aprox.", specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
+    retoque: { name: "Retoque de perfeccionamiento", group: "Naturale Brows", desc: "Para clientas de Naturale Brows", price: "₡65.000", duration: 60, specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
+    refresh: { name: "Refrescamiento Naturale Brows", group: "Naturale Brows", desc: "Entre 1 y 2 años", price: "₡125.000", duration: 60, specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
+    valnb:   { name: "Cita de valoración", group: "Naturale Brows", desc: "Para Naturale Brows", price: "₡25.000", duration: 30, specialist: "Nicole Torres", calendar: "nicole", place: "Avalon Plaza, Local B05, Santa Ana" },
     rem:     { name: "Despigmentación de cejas", group: "Remoción de pigmento", desc: "Remoción con láser · incluye anestesia tópica", price: "₡75.000 por sesión", duration: 30, durationLabel: "30 min aprox.", specialist: "Luis Duarte", calendar: "luis", place: "Avalon Plaza, Local B05, Santa Ana" },
+    valrem:  { name: "Cita de valoración", group: "Remoción de pigmento", desc: "Para remoción de pigmento", price: "₡25.000", duration: 30, specialist: "Luis Duarte", calendar: "luis", place: "Avalon Plaza, Local B05, Santa Ana" },
     academy: { name: "Llamada informativa", group: "Academy", desc: "Método Naturale Brows · inversión y detalles del curso", price: "Sin costo", duration: 30, durationLabel: "Llamada personal", specialist: "Nicole Torres", calendar: "academy", place: "Llamada por WhatsApp", academyOnly: true }
   }
 };
